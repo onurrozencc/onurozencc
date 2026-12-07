@@ -9,9 +9,12 @@ I'm a technology enthusiast and Cloud Computing student interested in Linux syst
 
 I enjoy building practical projects, exploring new technologies, and turning ideas into working solutions.
 
-[![Website](https://img.shields.io/badge/Website-onurozenc.com-orange?style=for-the-badge&logo=googlechrome&logoColor=white)](https://onurozenc.com)
-[![GitHub](https://img.shields.io/badge/GitHub-onurozencc-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/onurozencc)
-[![Instagram](https://img.shields.io/badge/Instagram-onur__ozenc-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/onur__ozenc)
+<p align="center">
+  <a href="https://onurozenc.com">Website</a> •
+  <a href="https://github.com/onurozencc">GitHub</a> •
+  <a href="https://instagram.com/onur__ozenc">Instagram</a> •
+  <a href="https://x.com/onur__ozenc">X</a>
+</p>
 
 </div>
 
@@ -33,20 +36,20 @@ I enjoy building practical projects, exploring new technologies, and turning ide
 
 ### Programming & Web Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,php,js,html,css,laravel,mysql" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,php,js,html,css,laravel,mysql" alt="Programming technologies" />
 </p>
 
 ### Systems & Infrastructure
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,bash,git,github" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,bash,git,github" alt="Systems and infrastructure tools" />
 </p>
 
 ### Development Tools & IoT
 
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,vscode" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,vscode" alt="Development tools" />
 </p>
 
 ---
@@ -61,7 +64,7 @@ A system health analysis and safe troubleshooting tool developed for Pardus GNU/
 - Error detection and troubleshooting
 - One-click maintenance and repair approach
 
-[![View Project](https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/onurozencc/Pardus-Saglik-Merkezi)
+[View Repository →](https://github.com/onurozencc/Pardus-Saglik-Merkezi)
 
 ### ☁️ Cloud & Server Infrastructure Lab
 
@@ -84,40 +87,32 @@ Microcontroller-based experiments involving sensors and network communication.
 
 ---
 
-## 📊 GitHub Statistics
+## 📌 Currently Learning
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=onurozencc&show_icons=true&theme=github_dark&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onurozencc&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=onurozencc&theme=github-compact&hide_border=true)](https://github.com/onurozencc)
-
-</div>
+- Cloud Infrastructure
+- Linux Server Administration
+- Network Services and Protocols
+- System Security
+- Automation and Scripting
 
 ---
 
 ## 📫 Connect With Me
 
-<div align="center">
+<p align="center">
+  <a href="https://onurozenc.com">Personal Website</a> |
+  <a href="https://github.com/onurozencc">GitHub</a> |
+  <a href="https://instagram.com/onur__ozenc">Instagram</a> |
+  <a href="https://x.com/onur__ozenc">X</a>
+</p>
 
-[![Website](https://img.shields.io/badge/Website-onurozenc.com-orange?style=flat-square&logo=googlechrome)](https://onurozenc.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/onur-%C3%B6zen%C3%A7/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram)](https://instagram.com/onur__ozenc)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x)](https://x.com/onur__ozenc)
+<p align="center">
+  <a href="https://www.linkedin.com/">LinkedIn</a>
+</p>
 
-**Website:** https://onurozenc.com
-
-</div>
+<p align="center">
+  <strong>Email:</strong> iletisim@onurozenc.com
+</p>
 
 ---
 
